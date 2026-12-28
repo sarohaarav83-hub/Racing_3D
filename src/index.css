@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #161820;
+    color: #f8fafc;
+    font-family: "Noto Sans Devanagari", "Chakra Petch", system-ui, -apple-system, sans-serif;
+    user-select: none;
+    -webkit-user-select: none;
+    touch-action: none;
+    overscroll-behavior: none;
+  }
+}
+
+.font-racing {
+  font-family: "Chakra Petch", "Noto Sans Devanagari", system-ui, sans-serif;
+  font-variant-numeric: tabular-nums;
+}
+
+.font-hindi {
+  font-family: "Noto Sans Devanagari", system-ui, sans-serif;
+}
+
+.arcade-btn {
+  transition: transform 90ms cubic-bezier(0.16, 1, 0.3, 1),
+    background-color 110ms ease,
+    border-color 110ms ease,
+    box-shadow 90ms cubic-bezier(0.16, 1, 0.3, 1);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: none;
+}
+
+.arcade-btn-active,
+.arcade-btn:active {
+  transform: translateY(4px) scale(0.97);
+}
+
+.letterbox-bar {
+  transition: transform 280ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .arcade-btn,
+  .letterbox-bar {
+    transition: none;
+  }
+}
